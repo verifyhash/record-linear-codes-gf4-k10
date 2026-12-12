@@ -1,7 +1,7 @@
 {
   "title": "Two New Record Linear Codes over GF(4) of Dimension 10: [211, 10, 140]_4 and [210, 10, 139]_4",
   "upload_type": "dataset",
-  "description": "Explicit 10 x n generator matrices, compact algebraic specification, and standalone exhaustive Python, C++20, SageMath, and Magma verifiers (checking all 4^10 - 1 = 1,048,575 nonzero codewords) for two new record linear codes over GF(4): [211, 10, 140]_4 (improving live codetables.de lower bound 139 -> 140, upper 150, exact A_140 = 2,352) and its direct 1-coordinate puncturing [210, 10, 139]_4 (improving live codetables.de lower bound 138 -> 139, upper 150, exact A_139 = 1,140), constructed via exact circular-FFT projective column extension of a 4-divisible Hermitian self-orthogonal prime-m (m=41) PIQT parent code [205, 10, 136]_4 (A_136 = 2,706, A_137 = A_138 = A_139 = 0).",
+  "description": "Explicit 10 x n generator matrices, compact algebraic specification, and standalone exhaustive Python, C++20, SageMath, and Magma verifiers (checking all 4^10 - 1 = 1,048,575 nonzero codewords) for two new record linear codes over GF(4): [211, 10, 140]_4 (improving live codetables.de lower bound 139 -> 140, upper 150, exact A_140 = 2,352) and its direct 1-coordinate puncturing [210, 10, 139]_4 (improving live codetables.de lower bound 138 -> 139, upper 150, exact A_139 = 1,140), constructed via projective column extension of a 4-divisible Hermitian self-orthogonal prime-m (m=41) PIQT parent code [205, 10, 136]_4 (A_136 = 2,706, A_137 = A_138 = A_139 = 0).",
   "creators": [
     {
       "name": "VerifyHash",

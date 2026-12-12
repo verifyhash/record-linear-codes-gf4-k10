@@ -1,10 +1,12 @@
 # Two New Record Linear Codes over GF(4) of Dimension 10: `[211, 10, 140]_4` and `[210, 10, 139]_4`
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25129895.svg)](https://doi.org/10.5281/zenodo.25129895)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Explicit $10 \times n$ generator matrices, compact algebraic trace specifications, and standalone exhaustive verifiers for **two new linear error-correcting codes** over $\mathbb{F}_4 = \mathbb{F}_2[w]/(w^2 + w + 1)$—**`[211, 10, 140]_4`** and **`[210, 10, 139]_4`**—each strictly improving the live lower bound in **Markus Grassl's `codetables.de`** (checked `2026-12-12`) by **`+1`**.
 
-Both record codes are constructed by extending a **4-divisible Hermitian self-orthogonal 5-block Projective Irreducible Quasi-Twisted (PIQT)** parent base **`[205, 10, 136]_4`** (prime block length $m = 41$, included for full mathematical reproducibility; ties `codetables.de` and is **not** claimed as a new record) with 5 and 6 projective columns chosen via exact circular-FFT cross-correlation over $\mathbb{P}(\mathbb{F}_4^{10})$.
+Both record codes are constructed by extending a **4-divisible Hermitian self-orthogonal 5-block Projective Irreducible Quasi-Twisted (PIQT)** parent base **`[205, 10, 136]_4`** (prime block length $m = 41$, included for full mathematical reproducibility; ties `codetables.de` and is **not** claimed as a new record) with 5 and 6 explicit projective columns in $\mathbb{P}(\mathbb{F}_4^{10})$.
 
 Every claimed minimum Hamming distance $d$ and exact nonzero minimum-weight multiplicity $A_d$ (divisible by $q - 1 = 3$) is **100% exhaustively verified** across **all** $4^{10} - 1 = 1{,}048{,}575$ nonzero codewords ($349{,}525$ projective codewords). Neither code is claimed to be globally optimal; both remain strictly below the upper bound $150$ listed in `codetables.de`.
 
@@ -32,11 +34,11 @@ Every claimed minimum Hamming distance $d$ and exact nonzero minimum-weight mult
 3. **Prime-$m$ Hermitian Self-Orthogonal 4-Divisible PIQT Base ($m = 41$):**
    Since $m = 41$ is prime, $41 \mid (2^{10} + 1) = 1025$, and $41$ divides neither proper subfield projective order $(4^2 - 1)/3 = 5$ nor $(4^5 - 1)/3 = 341$, the projective period factors cleanly as $P = 41 \cdot N$ with $N = 8{,}525$. Every single 41-column cyclic block $\{(s + j N) \bmod P : 0 \le j < 41\}$ satisfies $G_{\text{blk}} G_{\text{blk}}^\dagger = 0$ over $\mathbb{F}_4$ and has every single orbit weight in $\{20, 24, 28, 32, 36\} \subset 4\mathbb{Z}$. Consequently, **every** $p$-block PIQT code formed from $m = 41$ blocks is both Hermitian self-orthogonal and **4-divisible**. Choosing the 5 shifts
    $$S = (0,\; 6501,\; 5689,\; 6331,\; 4831)$$
-   (found via exact soft-min FFT coordinate descent over all $N = 8{,}525$ shifts) yields `[205, 10, 136]_4` with only $22$ minimum-weight orbits ($902$ projective / $2{,}706$ nonzero codewords at weight $136$) and an exact **3-weight spectral gap** $A_{137} = A_{138} = A_{139} = 0$ before the next nonzero weight $A_{140} = 30{,}873$ ($10{,}291$ projective).
-4. **Exact Circular-FFT Projective Column Extension:**
+   yields `[205, 10, 136]_4` with only $22$ minimum-weight orbits ($902$ projective / $2{,}706$ nonzero codewords at weight $136$) and an exact **3-weight spectral gap** $A_{137} = A_{138} = A_{139} = 0$ before the next nonzero weight $A_{140} = 30{,}873$ ($10{,}291$ projective).
+4. **Projective Column Extension:**
    Because $A_{137} = A_{138} = A_{139} = 0$ in `[205, 10, 136]_4`, lifting minimum distance from $136$ to $139$ (at $n = 210$) or $140$ (at $n = 211$) requires covering **only** the $902$ projective weight-136 codewords (every higher-weight base codeword already has weight $\ge 140$). Appending the 6 pairwise projectively distinct columns at LFSR positions
    $$E = (54290,\; 31834,\; 1970,\; 314935,\; 37901,\; 46857)$$
-   (selected via exact length-$P$ circular FFT cross-correlation and 1-opt refinement over all $349{,}525$ projective columns) lifts every weight-136 codeword by at least $+3$ across the first 5 columns (**`[210, 10, 139]_4`**, exact $A_{139} = 1,140$) and by at least $+4$ across all 6 columns (**`[211, 10, 140]_4`**, exact $A_{140} = 2,352$). All 211 columns are pairwise projectively distinct and full rank $k = 10$.
+   lifts every weight-136 codeword by at least $+3$ across the first 5 columns (**`[210, 10, 139]_4`**, exact $A_{139} = 1,140$) and by at least $+4$ across all 6 columns (**`[211, 10, 140]_4`**, exact $A_{140} = 2,352$). All 211 columns are pairwise projectively distinct and full rank $k = 10$.
 
 ## 4. Independent Verification (Python, C++20, SageMath, & Magma)
 
