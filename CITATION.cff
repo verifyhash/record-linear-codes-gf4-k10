@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these GF(4) linear codes or generator matrices, please cite this release."
+title: "Two New Record Linear Codes over GF(4) of Dimension 10: [211, 10, 140]_4 and [210, 10, 139]_4"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+authors:
+  - name: "VerifyHash"
+repository-code: "https://github.com/verifyhash/record-linear-codes-gf4-k10"
+keywords:
+  - coding theory
+  - linear codes
+  - GF(4)
+  - quasi-twisted codes
+  - Hermitian self-orthogonal codes
+  - minimum distance
+  - codetables.de

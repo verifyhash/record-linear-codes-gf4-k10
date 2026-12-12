@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "generated_date": "2026-12-12",
+  "field": "GF(4) = F_2[w]/(w^2 + w + 1)",
+  "k": 10,
+  "nonzero_codewords_exhaustively_verified": 1048575,
+  "codes": [
+    {
+      "slug": "gf4_n211_k10_d140",
+      "n": 211,
+      "k": 10,
+      "d": 140,
+      "exact_A_d_nonzero": 2352,
+      "exact_A_d_projective": 784,
+      "is_new_codetables_record": true,
+      "codetables_lo": 139,
+      "codetables_hi": 150,
+      "json_file": "codes/gf4_n211_k10_d140.json",
+      "txt_file": "codes/gf4_n211_k10_d140_G.txt",
+      "json_sha256": "5fbb7f1efb972b5590bf27115793588ef229746f44a521f99c7497a057c181ae",
+      "txt_sha256": "729a1105fa3d3aab109b82fca680e78c0452be676dbfb7b3c402b82560e503d4"
+    },
+    {
+      "slug": "gf4_n210_k10_d139",
+      "n": 210,
+      "k": 10,
+      "d": 139,
+      "exact_A_d_nonzero": 1140,
+      "exact_A_d_projective": 380,
+      "is_new_codetables_record": true,
+      "codetables_lo": 138,
+      "codetables_hi": 150,
+      "json_file": "codes/gf4_n210_k10_d139.json",
+      "txt_file": "codes/gf4_n210_k10_d139_G.txt",
+      "json_sha256": "7d6122caacc86857e8ad87433fa3fb15196fc52ad1d31e1bb0e1fb00bcef99bf",
+      "txt_sha256": "68031cb8cc0e5d87b402c4fe320d288ad6b3a97c00be57e0dfc8c4133d053eb9"
+    },
+    {
+      "slug": "gf4_n205_k10_d136_parent",
+      "n": 205,
+      "k": 10,
+      "d": 136,
+      "exact_A_d_nonzero": 2706,
+      "exact_A_d_projective": 902,
+      "is_new_codetables_record": false,
+      "codetables_lo": 136,
+      "codetables_hi": 146,
+      "json_file": "codes/gf4_n205_k10_d136_parent.json",
+      "txt_file": "codes/gf4_n205_k10_d136_parent_G.txt",
+      "json_sha256": "d25324535acd387c54863a2292114635896a89637e17ebd91f38c08d61adba9d",
+      "txt_sha256": "9229fd1aee3bedf90b9f306ad0d3f0b82ecef070f213077cc0b17b869d825990"
+    }
+  ]
+}
